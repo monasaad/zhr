@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  The watch app records position in the background, so it declares the
+	  `location` background mode.
+
+	  This key has to live in the Info.plist FILE. There is no
+	  INFOPLIST_KEY_UIBackgroundModes build setting, so the "Custom watchOS
+	  Target Properties" row for it writes here rather than into the target's
+	  build settings.
+
+	  `remote-notification` was removed: nothing in the app registers for
+	  remote notifications, and a background mode that is declared but unused
+	  is a question at review time with no good answer.
+
+	  Do NOT replace this with WKBackgroundModes. That key exists (watchOS 3.0+)
+	  but accepts only workout-processing, self-care, mindfulness,
+	  physical-therapy, alarm and underwater-depth — there is no `location`
+	  value, so WKBackgroundModes = [location] would silently do nothing.
+	-->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
+</dict>
+</plist>

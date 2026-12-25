@@ -1,0 +1,1020 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F9D30D9C2F2202B4000B5C11 /* ZHR Watch App Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F9D30D7C2F2202B3000B5C11 /* ZHR Watch App Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F98B9B772E96501300E89267 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F98B9B612E96501100E89267 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F98B9B682E96501100E89267;
+			remoteInfo = ZHR;
+		};
+		F98B9B812E96501300E89267 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F98B9B612E96501100E89267 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F98B9B682E96501100E89267;
+			remoteInfo = ZHR;
+		};
+		F9D30D892F2202B4000B5C11 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F98B9B612E96501100E89267 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9D30D7B2F2202B3000B5C11;
+			remoteInfo = "ZHR Watch App Watch App";
+		};
+		F9D30D932F2202B4000B5C11 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F98B9B612E96501100E89267 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9D30D7B2F2202B3000B5C11;
+			remoteInfo = "ZHR Watch App Watch App";
+		};
+		F9D30D9A2F2202B4000B5C11 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F98B9B612E96501100E89267 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9D30D7B2F2202B3000B5C11;
+			remoteInfo = "ZHR Watch App Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F9D30D9D2F2202B4000B5C11 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				F9D30D9C2F2202B4000B5C11 /* ZHR Watch App Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F98B9B692E96501100E89267 /* ZHR.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZHR.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F98B9B762E96501300E89267 /* ZHRTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZHRTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F98B9B802E96501300E89267 /* ZHRUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZHRUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9D30D7C2F2202B3000B5C11 /* ZHR Watch App Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ZHR Watch App Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9D30D882F2202B4000B5C11 /* ZHR Watch App Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ZHR Watch App Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9D30D922F2202B4000B5C11 /* ZHR Watch App Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ZHR Watch App Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F9D30DAF2F2209D9000B5C11 /* Exceptions for "ZHR" folder in "ZHR" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F98B9B682E96501100E89267 /* ZHR */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F98B9B6B2E96501100E89267 /* ZHR */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F9D30DAF2F2209D9000B5C11 /* Exceptions for "ZHR" folder in "ZHR" target */,
+			);
+			path = ZHR;
+			sourceTree = "<group>";
+		};
+		F98B9B792E96501300E89267 /* ZHRTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ZHRTests;
+			sourceTree = "<group>";
+		};
+		F98B9B832E96501300E89267 /* ZHRUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ZHRUITests;
+			sourceTree = "<group>";
+		};
+		F9D30D7D2F2202B3000B5C11 /* ZHR Watch App Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ZHR Watch App Watch App";
+			sourceTree = "<group>";
+		};
+		F9D30D8B2F2202B4000B5C11 /* ZHR Watch App Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ZHR Watch App Watch AppTests";
+			sourceTree = "<group>";
+		};
+		F9D30D952F2202B4000B5C11 /* ZHR Watch App Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ZHR Watch App Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F98B9B662E96501100E89267 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98B9B732E96501300E89267 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98B9B7D2E96501300E89267 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D792F2202B3000B5C11 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D852F2202B4000B5C11 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D8F2F2202B4000B5C11 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F98B9B602E96501100E89267 = {
+			isa = PBXGroup;
+			children = (
+				F98B9B6B2E96501100E89267 /* ZHR */,
+				F98B9B792E96501300E89267 /* ZHRTests */,
+				F98B9B832E96501300E89267 /* ZHRUITests */,
+				F9D30D7D2F2202B3000B5C11 /* ZHR Watch App Watch App */,
+				F9D30D8B2F2202B4000B5C11 /* ZHR Watch App Watch AppTests */,
+				F9D30D952F2202B4000B5C11 /* ZHR Watch App Watch AppUITests */,
+				F98B9B6A2E96501100E89267 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F98B9B6A2E96501100E89267 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F98B9B692E96501100E89267 /* ZHR.app */,
+				F98B9B762E96501300E89267 /* ZHRTests.xctest */,
+				F98B9B802E96501300E89267 /* ZHRUITests.xctest */,
+				F9D30D7C2F2202B3000B5C11 /* ZHR Watch App Watch App.app */,
+				F9D30D882F2202B4000B5C11 /* ZHR Watch App Watch AppTests.xctest */,
+				F9D30D922F2202B4000B5C11 /* ZHR Watch App Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F98B9B682E96501100E89267 /* ZHR */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F98B9B8A2E96501300E89267 /* Build configuration list for PBXNativeTarget "ZHR" */;
+			buildPhases = (
+				F98B9B652E96501100E89267 /* Sources */,
+				F98B9B662E96501100E89267 /* Frameworks */,
+				F98B9B672E96501100E89267 /* Resources */,
+				F9D30D9D2F2202B4000B5C11 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9D30D9B2F2202B4000B5C11 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F98B9B6B2E96501100E89267 /* ZHR */,
+			);
+			name = ZHR;
+			packageProductDependencies = (
+			);
+			productName = ZHR;
+			productReference = F98B9B692E96501100E89267 /* ZHR.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F98B9B752E96501300E89267 /* ZHRTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F98B9B8D2E96501300E89267 /* Build configuration list for PBXNativeTarget "ZHRTests" */;
+			buildPhases = (
+				F98B9B722E96501300E89267 /* Sources */,
+				F98B9B732E96501300E89267 /* Frameworks */,
+				F98B9B742E96501300E89267 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F98B9B782E96501300E89267 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F98B9B792E96501300E89267 /* ZHRTests */,
+			);
+			name = ZHRTests;
+			packageProductDependencies = (
+			);
+			productName = ZHRTests;
+			productReference = F98B9B762E96501300E89267 /* ZHRTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F98B9B7F2E96501300E89267 /* ZHRUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F98B9B902E96501300E89267 /* Build configuration list for PBXNativeTarget "ZHRUITests" */;
+			buildPhases = (
+				F98B9B7C2E96501300E89267 /* Sources */,
+				F98B9B7D2E96501300E89267 /* Frameworks */,
+				F98B9B7E2E96501300E89267 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F98B9B822E96501300E89267 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F98B9B832E96501300E89267 /* ZHRUITests */,
+			);
+			name = ZHRUITests;
+			packageProductDependencies = (
+			);
+			productName = ZHRUITests;
+			productReference = F98B9B802E96501300E89267 /* ZHRUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F9D30D7B2F2202B3000B5C11 /* ZHR Watch App Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9D30DA42F2202B4000B5C11 /* Build configuration list for PBXNativeTarget "ZHR Watch App Watch App" */;
+			buildPhases = (
+				F9D30D782F2202B3000B5C11 /* Sources */,
+				F9D30D792F2202B3000B5C11 /* Frameworks */,
+				F9D30D7A2F2202B3000B5C11 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F9D30D7D2F2202B3000B5C11 /* ZHR Watch App Watch App */,
+			);
+			name = "ZHR Watch App Watch App";
+			packageProductDependencies = (
+			);
+			productName = "ZHR Watch App Watch App";
+			productReference = F9D30D7C2F2202B3000B5C11 /* ZHR Watch App Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F9D30D872F2202B4000B5C11 /* ZHR Watch App Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9D30DA52F2202B4000B5C11 /* Build configuration list for PBXNativeTarget "ZHR Watch App Watch AppTests" */;
+			buildPhases = (
+				F9D30D842F2202B4000B5C11 /* Sources */,
+				F9D30D852F2202B4000B5C11 /* Frameworks */,
+				F9D30D862F2202B4000B5C11 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9D30D8A2F2202B4000B5C11 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F9D30D8B2F2202B4000B5C11 /* ZHR Watch App Watch AppTests */,
+			);
+			name = "ZHR Watch App Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "ZHR Watch App Watch AppTests";
+			productReference = F9D30D882F2202B4000B5C11 /* ZHR Watch App Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F9D30D912F2202B4000B5C11 /* ZHR Watch App Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9D30DA62F2202B4000B5C11 /* Build configuration list for PBXNativeTarget "ZHR Watch App Watch AppUITests" */;
+			buildPhases = (
+				F9D30D8E2F2202B4000B5C11 /* Sources */,
+				F9D30D8F2F2202B4000B5C11 /* Frameworks */,
+				F9D30D902F2202B4000B5C11 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9D30D942F2202B4000B5C11 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F9D30D952F2202B4000B5C11 /* ZHR Watch App Watch AppUITests */,
+			);
+			name = "ZHR Watch App Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "ZHR Watch App Watch AppUITests";
+			productReference = F9D30D922F2202B4000B5C11 /* ZHR Watch App Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F98B9B612E96501100E89267 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					F98B9B682E96501100E89267 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					F98B9B752E96501300E89267 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = F98B9B682E96501100E89267;
+					};
+					F98B9B7F2E96501300E89267 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = F98B9B682E96501100E89267;
+					};
+					F9D30D7B2F2202B3000B5C11 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					F9D30D872F2202B4000B5C11 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = F9D30D7B2F2202B3000B5C11;
+					};
+					F9D30D912F2202B4000B5C11 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = F9D30D7B2F2202B3000B5C11;
+					};
+				};
+			};
+			buildConfigurationList = F98B9B642E96501100E89267 /* Build configuration list for PBXProject "ZHR" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F98B9B602E96501100E89267;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F98B9B6A2E96501100E89267 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F98B9B682E96501100E89267 /* ZHR */,
+				F98B9B752E96501300E89267 /* ZHRTests */,
+				F98B9B7F2E96501300E89267 /* ZHRUITests */,
+				F9D30D7B2F2202B3000B5C11 /* ZHR Watch App Watch App */,
+				F9D30D872F2202B4000B5C11 /* ZHR Watch App Watch AppTests */,
+				F9D30D912F2202B4000B5C11 /* ZHR Watch App Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F98B9B672E96501100E89267 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98B9B742E96501300E89267 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98B9B7E2E96501300E89267 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D7A2F2202B3000B5C11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D862F2202B4000B5C11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D902F2202B4000B5C11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F98B9B652E96501100E89267 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98B9B722E96501300E89267 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98B9B7C2E96501300E89267 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D782F2202B3000B5C11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D842F2202B4000B5C11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9D30D8E2F2202B4000B5C11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F98B9B782E96501300E89267 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F98B9B682E96501100E89267 /* ZHR */;
+			targetProxy = F98B9B772E96501300E89267 /* PBXContainerItemProxy */;
+		};
+		F98B9B822E96501300E89267 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F98B9B682E96501100E89267 /* ZHR */;
+			targetProxy = F98B9B812E96501300E89267 /* PBXContainerItemProxy */;
+		};
+		F9D30D8A2F2202B4000B5C11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9D30D7B2F2202B3000B5C11 /* ZHR Watch App Watch App */;
+			targetProxy = F9D30D892F2202B4000B5C11 /* PBXContainerItemProxy */;
+		};
+		F9D30D942F2202B4000B5C11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9D30D7B2F2202B3000B5C11 /* ZHR Watch App Watch App */;
+			targetProxy = F9D30D932F2202B4000B5C11 /* PBXContainerItemProxy */;
+		};
+		F9D30D9B2F2202B4000B5C11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9D30D7B2F2202B3000B5C11 /* ZHR Watch App Watch App */;
+			targetProxy = F9D30D9A2F2202B4000B5C11 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F98B9B882E96501300E89267 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F98B9B892E96501300E89267 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F98B9B8B2E96501300E89267 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ZHR/ZHR.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZHR/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "ZHR reads steps, heart rate, sleep and walking steadiness so you can see how the person you care for is doing. Readings stay on this iPhone.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.zhrr;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F98B9B8C2E96501300E89267 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ZHR/ZHR.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZHR/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "ZHR reads steps, heart rate, sleep and walking steadiness so you can see how the person you care for is doing. Readings stay on this iPhone.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.zhrr;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F98B9B8E2E96501300E89267 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.ZHRTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZHR.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ZHR";
+			};
+			name = Debug;
+		};
+		F98B9B8F2E96501300E89267 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.ZHRTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZHR.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ZHR";
+			};
+			name = Release;
+		};
+		F98B9B912E96501300E89267 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.ZHRUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ZHR;
+			};
+			name = Debug;
+		};
+		F98B9B922E96501300E89267 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.ZHRUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ZHR;
+			};
+			name = Release;
+		};
+		F9D30D9E2F2202B4000B5C11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ZHR Watch App Watch App/ZHR Watch App Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ZHR-Watch-App-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ZHR Watch App";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "ZHR reads your heart rate so it can tell whether the watch is being worn, and shares it with the family member who cares for you.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "ZHR shares your position with the family member who cares for you, including while the app is closed, so they can find you if you need help.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ZHR shares your position with the family member who cares for you, so they can find you if you need help.";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.mona.zhrr;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.zhrr.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		F9D30D9F2F2202B4000B5C11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ZHR Watch App Watch App/ZHR Watch App Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ZHR-Watch-App-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ZHR Watch App";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "ZHR reads your heart rate so it can tell whether the watch is being worn, and shares it with the family member who cares for you.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "ZHR shares your position with the family member who cares for you, including while the app is closed, so they can find you if you need help.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ZHR shares your position with the family member who cares for you, so they can find you if you need help.";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.mona.zhrr;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mona.zhrr.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		F9D30DA02F2202B4000B5C11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mona.ZHR-Watch-App-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZHR Watch App Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ZHR Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		F9D30DA12F2202B4000B5C11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mona.ZHR-Watch-App-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ZHR Watch App Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ZHR Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		F9D30DA22F2202B4000B5C11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mona.ZHR-Watch-App-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "ZHR Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		F9D30DA32F2202B4000B5C11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92FU2LD8G8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mona.ZHR-Watch-App-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "ZHR Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F98B9B642E96501100E89267 /* Build configuration list for PBXProject "ZHR" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F98B9B882E96501300E89267 /* Debug */,
+				F98B9B892E96501300E89267 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F98B9B8A2E96501300E89267 /* Build configuration list for PBXNativeTarget "ZHR" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F98B9B8B2E96501300E89267 /* Debug */,
+				F98B9B8C2E96501300E89267 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F98B9B8D2E96501300E89267 /* Build configuration list for PBXNativeTarget "ZHRTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F98B9B8E2E96501300E89267 /* Debug */,
+				F98B9B8F2E96501300E89267 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F98B9B902E96501300E89267 /* Build configuration list for PBXNativeTarget "ZHRUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F98B9B912E96501300E89267 /* Debug */,
+				F98B9B922E96501300E89267 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9D30DA42F2202B4000B5C11 /* Build configuration list for PBXNativeTarget "ZHR Watch App Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9D30D9E2F2202B4000B5C11 /* Debug */,
+				F9D30D9F2F2202B4000B5C11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9D30DA52F2202B4000B5C11 /* Build configuration list for PBXNativeTarget "ZHR Watch App Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9D30DA02F2202B4000B5C11 /* Debug */,
+				F9D30DA12F2202B4000B5C11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9D30DA62F2202B4000B5C11 /* Build configuration list for PBXNativeTarget "ZHR Watch App Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9D30DA22F2202B4000B5C11 /* Debug */,
+				F9D30DA32F2202B4000B5C11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F98B9B612E96501100E89267 /* Project object */;
+}

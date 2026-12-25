@@ -1,0 +1,32 @@
+# Xcode
+#
+# DerivedData and build products are regenerated, never committed.
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode's per-user state. These files record which files *you* had open and
+# which simulator *you* last used, so they cause nothing but merge conflicts.
+xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Debug symbols and archives
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.xcarchive
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+._*
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace

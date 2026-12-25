@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  The watch app needs no entitlements. It uses CoreLocation,
+	  WatchConnectivity and local notifications, none of which require one, and
+	  the `location` background mode lives in the Info.plist instead.
+
+	  Three entitlements were removed from this file because nothing used them:
+
+	  com.apple.developer.healthkit
+	  com.apple.developer.healthkit.access = [health-records]
+	    Clinical health records are a restricted entitlement that must be
+	    requested from Apple. The app never queries HKClinicalType, so this
+	    claimed access it did not have.
+
+	  com.apple.developer.healthkit.background-delivery
+	    Enables HKAnchoredObjectQuery background delivery, which the app does
+	    not use.
+
+	  HealthKit itself was dropped from the watch as well. The watch's job is to
+	  report position and battery; the iPhone reads heart rate, steps and sleep
+	  from HealthKit, where the watch's measurements arrive through the system's
+	  own watch-to-phone sync. Reading heart rate on the watch would not help
+	  detect an off-wrist watch either — a watch that is not being worn is not
+	  moving, so it sends no reports, so nothing would arrive any sooner than it
+	  already does.
+	-->
+</dict>
+</plist>
